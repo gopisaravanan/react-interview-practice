@@ -23,3 +23,5 @@ const App = () => {
 };
 
 export default App;
+
+// Explanation: When count changes, the parent re-renders. But the Child component doesn't re-render because its title prop hasn't changed.
