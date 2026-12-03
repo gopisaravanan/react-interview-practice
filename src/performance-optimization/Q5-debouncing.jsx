@@ -34,3 +34,9 @@ const App = () => {
 };
 
 export default App;
+
+// What happens now?
+// 1. User types R → timer starts.
+// 2. User types e before 500ms → previous timer is cleared.
+// 3. User types a → previous timer is cleared again.
+// 4. User stops typing for 500ms → API call executes.
